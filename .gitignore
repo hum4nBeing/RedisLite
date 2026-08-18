@@ -1,0 +1,26 @@
+# Build output
+build/
+cmake-build-debug/
+*.exe
+*.obj
+*.o
+.cache/
+
+# Environment and Data
+.env
+*.log
+
+# IDE and Editor
+.vscode/
+.idea/
+.clangd/
+compile_commands.json
+.DS_Store
+timeline.md
+
+# Python
+__pycache__/
+*.pyc
+
+#agents
+.agents/

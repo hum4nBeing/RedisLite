@@ -1,0 +1,22 @@
+services:
+  redislite:
+    build: .
+    image: redislite:latest
+    container_name: redislite_server
+    ports:
+      - "127.0.0.1:6379:6379"
+    env_file:
+      - .env
+    volumes:
+      - redislite_data:/app/data
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+          pids: 100
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  redislite_data:
